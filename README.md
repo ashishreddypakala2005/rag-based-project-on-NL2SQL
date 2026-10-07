@@ -50,8 +50,9 @@ pip install -r requirements.txt
 
 ```bash
 python main.py
-http://localhost:8501
+
 ```
+http://localhost:8501
 
 ## 🔄 Workflow
 
